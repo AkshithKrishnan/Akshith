@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Akshith Krishnan K R</h1>
-<h3 align="center">🎓 MCA Graduate Student at Visvesvaraya Technological University, Mysuru 💻 Passionate about Machine Learning, Cloud Computing, and Cybersecurity</h3>
+<h3 align="center">🎓 MCA Graduate Student at Visvesvaraya Technological University, Mysuru 💻 Passionate about Data Analyst,Machine Learning, Cloud Computing, and Cybersecurity</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=akshithkrishnan&label=Profile%20views&color=0e75b6&style=flat" alt="akshithkrishnan" /> </p>
 
@@ -9,7 +9,7 @@
 
 - 👯 I’m looking to collaborate on *Machine Learning & AI-based projects Cloud-based application development Cybersecurity tools and simulations*
 
-- 💬 Ask me about *Python, Java, MySQL, Machine Learning, Cloud Computing, or Cybersecurity How to get started with Data-driven Projects*
+- 💬 Ask me about *Python, Java, MySQL, Data Analyst ,Machine Learning, Cloud Computing, or Cybersecurity How to get started with Data-driven Projects*
 
 - 📫 How to reach me *akshithkrishnan33@gmail.com*
 
